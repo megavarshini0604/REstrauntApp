@@ -1,0 +1,52 @@
+{% extends "menu/base.html" %}
+
+{% block title %}Home | Olive &amp; Ember{% endblock %}
+
+{% block content %}
+<main class="page-shell">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">A little taste of the Mediterranean</span>
+      <h1>30% Off<br>This Weekend</h1>
+      <p>
+        Seasonal ingredients, warm hospitality, and generous plates made
+        for sharing. Join us this weekend and enjoy 30% off your meal.
+      </p>
+      <a class="button" href="{% url 'menu_page' %}">Explore the menu <span>↗</span></a>
+    </div>
+  </section>
+
+  <section class="home-cards">
+    <article class="home-card">
+      <span class="card-kicker">Fresh from our kitchen</span>
+      <h2>Our New Menu</h2>
+      <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=85"
+           alt="Freshly grilled skewers">
+      <p>Seasonal ingredients, bright Mediterranean flavors, and new favorites made fresh every day.</p>
+      <a href="{% url 'menu_page' %}" class="text-link">See our new menu →</a>
+    </article>
+
+    <article class="home-card">
+      <span class="card-kicker">Make it a date</span>
+      <h2>Book a Table</h2>
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85"
+           alt="Colorful fresh salad">
+      <p>Bring your favorite people, settle in, and let us make your meal together special.</p>
+      <a href="{% url 'contact' %}" class="text-link">Book your table →</a>
+    </article>
+
+    <article class="home-card">
+      <span class="card-kicker">Come on in</span>
+      <h2>Opening Hours</h2>
+      <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85"
+           alt="Chef preparing a dish">
+      <p>Drop by for a relaxed lunch, an easy dinner, or something worth celebrating.</p>
+      <ul class="opening-hours">
+        <li><span>Mon – Fri</span><strong>2pm – 10pm</strong></li>
+        <li><span>Saturday</span><strong>2pm – 11pm</strong></li>
+        <li><span>Sunday</span><strong>2pm – 9pm</strong></li>
+      </ul>
+    </article>
+  </section>
+</main>
+{% endblock %}

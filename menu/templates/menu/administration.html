@@ -1,0 +1,25 @@
+{% extends "menu/base.html" %}
+
+{% block title %}Administration | Olive &amp; Ember{% endblock %}
+
+{% block content %}
+<main class="page-shell inner-page">
+  <section class="page-heading">
+    <span class="eyebrow-dark">THE PEOPLE BEHIND THE TABLE</span>
+    <h1>Meet our team.</h1>
+    <p>Six people who bring care and character to every service.</p>
+  </section>
+
+  <section class="staff-grid">
+    {% for person in staff %}
+    <article class="staff-card">
+      <img src="{{ person.image }}" alt="Portrait of {{ person.name }}">
+      <div>
+        <h2>{{ person.name }}</h2>
+        <p>{{ person.role }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+</main>
+{% endblock %}

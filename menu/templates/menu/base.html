@@ -1,0 +1,33 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Olive &amp; Ember{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'menu/style.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{% url 'home' %}">
+      <span class="brand-icon" aria-hidden="true">✿</span>
+      <span>OLIVE <i>&amp;</i> EMBER</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'menu_page' %}">Menu</a>
+      <a href="{% url 'administration' %}">Administration</a>
+      <a href="{% url 'contact' %}">Contact Us</a>
+    </nav>
+  </header>
+
+  {% block content %}{% endblock %}
+
+  <footer class="site-footer">
+    <a href="{% url 'home' %}" class="footer-brand">OLIVE &amp; EMBER</a>
+    <span>Fresh food, good company.</span>
+    <span class="your-name">Megavarshini</span>
+  </footer>
+</body>
+</html>

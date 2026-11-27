@@ -1,0 +1,31 @@
+{% extends "menu/base.html" %}
+
+{% block title %}Menu | Olive &amp; Ember{% endblock %}
+
+{% block content %}
+<main class="page-shell inner-page">
+  <section class="page-heading">
+    <span class="eyebrow-dark">FROM OUR KITCHEN</span>
+    <h1>Good food, made with care.</h1>
+    <p>Explore a few of our favorite seasonal dishes.</p>
+  </section>
+
+  <section class="food-grid">
+    {% for item in food_items %}
+    <article class="food-card">
+      <img src="{{ item.image }}" alt="{{ item.name }}">
+      <div class="food-info">
+        <div class="food-title-row">
+          <div>
+            <span class="food-category">{{ item.category }}</span>
+            <h2>{{ item.name }}</h2>
+          </div>
+          <strong class="price">{{ item.price }}</strong>
+        </div>
+        <p>{{ item.description }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+</main>
+{% endblock %}
