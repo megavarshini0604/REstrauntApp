@@ -14,7 +14,7 @@ FOOD_ITEMS = [
         "category": "Starters",
         "description": "Crisp herb falafel served with lemon tahini and garden greens.",
         "price": "$11",
-        "image": "https://images.unsplash.com/photo-1593001874117-c99c800e3ebd?auto=format&fit=crop&w=800&q=85",
+        "image": "https://images.unsplash.com/photo-1702116625133-8fc7e0769237?auto=format&fit=crop&w=1200&q=80",
     },
     {
         "name": "Lemon Herb Soup",
